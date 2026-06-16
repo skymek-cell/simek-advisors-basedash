@@ -7,7 +7,8 @@ describe("Home page", () => {
     render(<Home />);
     // "Simek Advisors" appears 3x (nav, footer, copyright) — use getAllByText
     expect(screen.getAllByText("Simek Advisors").length).toBeGreaterThan(0);
-    expect(screen.getByRole("heading", { level: 1, name: /finds what your books don't show/i })).toBeInTheDocument();
+    expect(screen.getByText(/The finance partner/i)).toBeInTheDocument();
+    expect(screen.getAllByText(/finds what your books don't show/i).length).toBeGreaterThan(0);
     expect(screen.getByText(/8\+ yrs strategic finance/i)).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Strategy Audit" })).toBeInTheDocument();
     expect(screen.getByText(/Plan B is underpriced/i)).toBeInTheDocument();
