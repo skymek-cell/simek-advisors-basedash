@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Simek Advisors — Basedash Variant
 
-## Getting Started
+The Basedash-styled visual variant of the Simek Advisors marketing site.
+Sister project to `../Airtable_website/` (the editorial-Airtable variant).
 
-First, run the development server:
+## Stack
+
+- Next.js 15 (App Router) + TypeScript
+- Tailwind CSS v4 (CSS-first via `@theme` in `app/globals.css`)
+- Geist via `next/font/google`
+- Vitest + RTL + jest-axe
+- Calendly popup widget (lazy-loaded on click)
+- Deployed on Vercel as a separate project from the Airtable variant
+
+See `../docs/superpowers/specs/2026-06-15-simek-advisors-basedash-variant-design.md` for design rationale.
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Test
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npx vitest run        # one-shot (avoids the pnpm deps-status gate)
+npx vitest            # watch mode
+```
 
-## Learn More
+## Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+pnpm --config.verify-deps-before-run=false build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Placeholders to swap before launch
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Placeholder | File | Purpose |
+|---|---|---|
+| `CALENDLY_URL` | `components/CalendlyButton.tsx` | Calendly popup target |
+| `LINKEDIN_URL` | `components/sections/Footer.tsx` | LinkedIn profile URL |
+| `SITE_URL` | `app/layout.tsx`, `app/robots.ts`, `app/sitemap.ts` | Custom domain when bought |
+| `public/og.svg` | (currently SVG) | Replace with 1200×630 PNG before launch — some social platforms don't render SVG OG images |
 
-## Deploy on Vercel
+## Notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `pnpm build` and `pnpm test` use `--config.verify-deps-before-run=false` to bypass the pnpm ignored-builds gate for `sharp` and `unrs-resolver`. Optionally run `pnpm approve-builds` interactively to permanently allow these scripts.
