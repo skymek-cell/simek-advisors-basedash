@@ -21,13 +21,13 @@ export function PricingComparisonTable() {
         {rows.map((r) => (
           <tr
             key={r.plan}
-            className={`border-b border-border-neutral/60 ${r.optimal ? "bg-purple-600/12" : ""}`}
+            className={`border-b border-border-neutral/60 ${r.optimal ? "bg-amber-500/12" : ""}`}
             data-optimal={r.optimal ? "true" : undefined}
           >
-            <td className={`py-2 ${r.optimal ? "text-purple-300 font-medium" : "text-text-secondary"}`}>{r.plan}</td>
+            <td className={`py-2 ${r.optimal ? "text-amber-300 font-medium" : "text-text-secondary"}`}>{r.plan}</td>
             <td className="py-2 text-right text-text-primary">{r.price}</td>
             <td className="py-2 text-right text-text-secondary">{r.conversion}</td>
-            <td className={`py-2 text-right ${r.optimal ? "text-green-500 font-medium" : "text-text-primary"}`}>{r.arr}</td>
+            <td className={`py-2 text-right ${r.optimal ? "text-sage-500 font-medium" : "text-text-primary"}`}>{r.arr}</td>
           </tr>
         ))}
       </tbody>

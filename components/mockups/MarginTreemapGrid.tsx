@@ -8,9 +8,9 @@ const boxes: Box[] = [
 ];
 
 const toneClasses: Record<Box["tone"], string> = {
-  high: "bg-purple-600/40 border-purple-500/60 text-purple-100",
+  high: "bg-amber-500/40 border-amber-500/60 text-amber-100",
   mid: "bg-bg-card-elevated border-border-neutral-strong text-text-secondary",
-  loss: "bg-red-400/15 border-red-400/40 text-red-400",
+  loss: "bg-clay-400/15 border-clay-400/40 text-clay-400",
 };
 
 export function MarginTreemapGrid() {

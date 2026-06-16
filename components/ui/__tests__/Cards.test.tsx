@@ -8,13 +8,13 @@ describe("GlowCard", () => {
     render(<GlowCard>Hello</GlowCard>);
     expect(screen.getByText("Hello")).toBeInTheDocument();
   });
-  it("adds animate-purple-pulse class when pulse=true", () => {
+  it("adds animate-amber-pulse class when pulse=true", () => {
     const { container } = render(<GlowCard pulse>Hi</GlowCard>);
-    expect(container.firstChild).toHaveClass("animate-purple-pulse");
+    expect(container.firstChild).toHaveClass("animate-amber-pulse");
   });
-  it("does NOT add animate-purple-pulse when pulse is omitted", () => {
+  it("does NOT add animate-amber-pulse when pulse is omitted", () => {
     const { container } = render(<GlowCard>Hi</GlowCard>);
-    expect(container.firstChild).not.toHaveClass("animate-purple-pulse");
+    expect(container.firstChild).not.toHaveClass("animate-amber-pulse");
   });
 });
 

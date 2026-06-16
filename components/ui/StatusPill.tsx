@@ -2,9 +2,9 @@ type Variant = "win" | "warn" | "loss";
 type Props = { children: React.ReactNode; variant: Variant; live?: boolean; className?: string };
 
 const variantClasses: Record<Variant, string> = {
-  win: "text-green-500 bg-green-500/10 border-green-500/30",
+  win: "text-sage-500 bg-sage-500/10 border-sage-500/30",
   warn: "text-yellow-300 bg-yellow-500/10 border-yellow-500/30",
-  loss: "text-red-400 bg-red-400/10 border-red-400/30",
+  loss: "text-clay-400 bg-clay-400/10 border-clay-400/30",
 };
 
 export function StatusPill({ children, variant, live = false, className = "" }: Props) {

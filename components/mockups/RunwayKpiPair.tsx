@@ -9,7 +9,7 @@ export function RunwayKpiPair() {
           <StatusPill variant="loss" live>tight</StatusPill>
         </div>
         <div>
-          <div className="text-kpi text-red-400">9 mo</div>
+          <div className="text-kpi text-clay-400">9 mo</div>
           <div className="text-body-sm text-text-tertiary mt-1">Cash $720K · Burn $80K/mo</div>
         </div>
       </div>
@@ -19,7 +19,7 @@ export function RunwayKpiPair() {
           <StatusPill variant="win">safe</StatusPill>
         </div>
         <div>
-          <div className="text-kpi text-green-500">14 mo</div>
+          <div className="text-kpi text-sage-500">14 mo</div>
           <div className="text-body-sm text-text-tertiary mt-1">Cash $720K · Burn $54K/mo</div>
         </div>
       </div>

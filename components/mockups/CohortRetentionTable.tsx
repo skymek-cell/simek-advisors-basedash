@@ -11,7 +11,7 @@ const data: number[][] = [
 
 function cellBg(v: number): string {
   const alpha = 0.05 + (v / 100) * 0.5;
-  return `rgba(126, 98, 199, ${alpha.toFixed(2)})`;
+  return `rgba(200, 119, 46, ${alpha.toFixed(2)})`;
 }
 
 export function CohortRetentionTable() {
@@ -39,7 +39,7 @@ export function CohortRetentionTable() {
                   >
                     {v}
                     {isDropZone && (
-                      <span className="absolute top-0.5 right-0.5 w-1 h-1 rounded-full bg-red-400" aria-hidden />
+                      <span className="absolute top-0.5 right-0.5 w-1 h-1 rounded-full bg-clay-400" aria-hidden />
                     )}
                   </div>
                 </td>

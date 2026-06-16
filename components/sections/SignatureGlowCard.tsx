@@ -5,10 +5,10 @@ export function SignatureGlowCard() {
     <section className="bg-bg-base">
       <div className="container-page py-section">
         <div
-          className="relative rounded-xl p-12 md:p-16 border purple-glow-soft"
+          className="relative rounded-xl p-12 md:p-16 border amber-glow-soft"
           style={{
-            background: "linear-gradient(180deg, #2d2250 0%, rgba(109, 84, 159, 0.4) 50%, #050607 100%)",
-            borderColor: "rgba(167, 124, 255, 0.3)",
+            background: "linear-gradient(180deg, #144840 0%, rgba(200, 119, 46, 0.18) 50%, #0a2622 100%)",
+            borderColor: "rgba(219, 160, 112, 0.3)",
           }}
         >
           <h2 className="text-display-md text-text-primary max-w-3xl">

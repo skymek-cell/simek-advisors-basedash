@@ -47,7 +47,7 @@ export function Services() {
             <article key={s.title} className="bg-bg-card border border-border-neutral rounded-lg p-6 flex flex-col gap-4">
               <div className="flex items-center justify-between">
                 <h3 className="text-title-md text-text-primary">{s.title}</h3>
-                <span className="text-caption text-purple-300 uppercase tracking-[0.4px]">{s.cadence}</span>
+                <span className="text-caption text-amber-300 uppercase tracking-[0.4px]">{s.cadence}</span>
               </div>
               <p className="text-body-md text-text-secondary">{s.promise}</p>
               <ul className="text-body-md text-text-secondary space-y-2 list-disc pl-5">
@@ -56,7 +56,7 @@ export function Services() {
               <p className="text-body-md text-text-tertiary mt-auto">
                 <span className="font-medium text-text-primary">Best for:</span> {s.bestFor}
               </p>
-              <a href="#book" className="text-body-md text-purple-300 mt-2 hover:text-purple-100">Talk about this →</a>
+              <a href="#book" className="text-body-md text-amber-300 mt-2 hover:text-amber-100">Talk about this →</a>
             </article>
           ))}
         </div>

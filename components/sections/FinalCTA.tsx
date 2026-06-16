@@ -4,7 +4,7 @@ export function FinalCTA() {
   return (
     <section id="book" className="bg-bg-base">
       <div className="container-page py-section">
-        <div className="relative rounded-xl p-12 md:p-16 bg-bg-card purple-glow animate-purple-pulse">
+        <div className="relative rounded-xl p-12 md:p-16 bg-bg-card amber-glow animate-amber-pulse">
           <h2 className="text-display-md text-text-primary max-w-3xl">
             Ready to find what your books don&apos;t show?
           </h2>

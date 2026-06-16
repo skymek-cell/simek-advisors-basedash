@@ -1,35 +1,30 @@
 @import "tailwindcss";
 
 @theme {
-  /* Backgrounds */
-  --color-bg-base: #000000;
-  --color-bg-card: #050607;
-  --color-bg-card-elevated: #0a0a0c;
+  /* Numari dark palette */
+  --color-bg-base: #0a2622;              /* deeper pine, page bg */
+  --color-bg-card: #0E3B36;              /* signature pine - card surface */
+  --color-bg-card-elevated: #144840;     /* slightly lighter pine */
 
-  /* Borders */
-  --color-border-neutral: #1a1a1c;
-  --color-border-neutral-strong: #2a2a2e;
+  --color-border-neutral: #1f3531;
+  --color-border-neutral-strong: #2d4a45;
 
-  /* Text */
-  --color-text-primary: #ffffff;
-  --color-text-secondary: rgba(255, 255, 255, 0.72);
-  --color-text-tertiary: rgba(255, 255, 255, 0.52);
+  --color-text-primary: #F4F1EA;          /* cream */
+  --color-text-secondary: rgba(244, 241, 234, 0.72);
+  --color-text-tertiary: rgba(244, 241, 234, 0.52);
 
-  /* Purples */
-  --color-purple-100: #efe7ff;
-  --color-purple-300: #c9b2ff;
-  --color-purple-400: #c084fc;
-  --color-purple-500: #a77cff;
-  --color-purple-600: #7d53f2;
-  --color-purple-700: #6d549f;
-  --color-purple-900: #2d2250;
+  /* Amber — the single Numari accent */
+  --color-amber-100: #F7E9D8;
+  --color-amber-300: #ECCDB0;
+  --color-amber-400: #DBA070;
+  --color-amber-500: #C8772E;            /* signature amber */
+  --color-amber-600: #A45D1F;            /* deeper amber */
+  --color-amber-700: #7E4818;
 
-  /* Greens */
-  --color-green-400: #34d399;
-  --color-green-500: #3fcb7f;
-
-  /* Red */
-  --color-red-400: #ff5e8f;
+  /* Functional status colors (kept for dashboard mockup pills, recolored to fit Numari warm palette) */
+  --color-sage-400: #9DB0A9;
+  --color-sage-500: #7A9089;             /* "win" — replaces previous green */
+  --color-clay-400: #C26A6A;             /* "loss" — replaces previous red */
 
   /* Spacing */
   --spacing-section: 96px;
@@ -98,7 +93,7 @@
     -webkit-font-smoothing: antialiased;
   }
   h1, h2, h3 { font-family: var(--font-display); color: var(--color-text-primary); }
-  ::selection { background-color: var(--color-purple-600); color: #fff; }
+  ::selection { background-color: var(--color-amber-500); color: #fff; }
 }
 
 @layer utilities {
@@ -111,32 +106,32 @@
     .container-page { padding-inline: 24px; }
   }
 
-  .purple-glow {
+  .amber-glow {
     box-shadow:
-      0 0 0 1px rgba(183, 166, 230, 0.62),
-      0 0 18px rgba(126, 98, 199, 0.48),
-      0 0 52px rgba(87, 62, 158, 0.34);
+      0 0 0 1px rgba(219, 160, 112, 0.62),
+      0 0 18px rgba(200, 119, 46, 0.48),
+      0 0 52px rgba(164, 93, 31, 0.34);
   }
-  .purple-glow-soft {
+  .amber-glow-soft {
     box-shadow:
-      0 0 0 1px rgba(183, 166, 230, 0.35),
-      0 0 14px rgba(126, 98, 199, 0.28);
+      0 0 0 1px rgba(219, 160, 112, 0.35),
+      0 0 14px rgba(200, 119, 46, 0.28);
   }
-  .animate-purple-pulse {
-    animation: purple-pulse 5.4s ease-in-out infinite;
+  .animate-amber-pulse {
+    animation: amber-pulse 5.4s ease-in-out infinite;
   }
-  @keyframes purple-pulse {
+  @keyframes amber-pulse {
     0%, 100% {
       box-shadow:
-        0 0 0 1px rgba(183, 166, 230, 0.62),
-        0 0 18px rgba(126, 98, 199, 0.48),
-        0 0 52px rgba(87, 62, 158, 0.34);
+        0 0 0 1px rgba(219, 160, 112, 0.62),
+        0 0 18px rgba(200, 119, 46, 0.48),
+        0 0 52px rgba(164, 93, 31, 0.34);
     }
     50% {
       box-shadow:
-        0 0 0 1px rgba(201, 178, 255, 0.78),
-        0 0 28px rgba(167, 124, 255, 0.62),
-        0 0 72px rgba(125, 83, 242, 0.5);
+        0 0 0 1px rgba(236, 205, 176, 0.78),
+        0 0 28px rgba(219, 160, 112, 0.62),
+        0 0 72px rgba(200, 119, 46, 0.5);
     }
   }
   .animate-live-pulse {

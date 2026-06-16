@@ -8,8 +8,8 @@ const rows = [
 ];
 
 const paybackColor: Record<typeof rows[number]["variant"], string> = {
-  win: "text-green-500",
-  loss: "text-red-400",
+  win: "text-sage-500",
+  loss: "text-clay-400",
   warn: "text-text-primary",
 };
 
