@@ -6,7 +6,10 @@ export function Footer() {
       <div className="container-page py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
           <div>
-            <div className="text-title-md text-text-primary">Simek Advisors</div>
+            <div className="flex items-center gap-2.5">
+              <img src="/numari-mark.svg" alt="" className="w-8 h-8" aria-hidden />
+              <span className="text-title-md text-text-primary">Numari</span>
+            </div>
             <p className="mt-2 text-caption text-text-tertiary uppercase tracking-[0.4px]">
               Strategic finance for San Diego SMBs.
             </p>
@@ -17,13 +20,13 @@ export function Footer() {
             <div>San Diego, CA — remote-friendly</div>
           </div>
           <div className="text-body-md">
-            <a href={LINKEDIN_URL} className="text-purple-300 hover:text-purple-100" target="_blank" rel="noopener noreferrer">
+            <a href={LINKEDIN_URL} className="text-amber-300 hover:text-amber-100" target="_blank" rel="noopener noreferrer">
               LinkedIn →
             </a>
           </div>
         </div>
         <div className="mt-12 pt-6 border-t border-border-neutral text-caption text-text-tertiary uppercase tracking-[0.4px]">
-          © 2026 Simek Advisors. All rights reserved.
+          © 2026 Numari. All rights reserved.
         </div>
       </div>
     </footer>

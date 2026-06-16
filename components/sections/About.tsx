@@ -10,7 +10,7 @@ export function About() {
             <div className="rounded-lg overflow-hidden border border-border-neutral max-w-[320px]">
               <Image
                 src="/headshot.jpg"
-                alt="Matt Simek, founder of Simek Advisors"
+                alt="Matt Simek, founder of Numari"
                 width={320}
                 height={320}
                 className="w-full h-auto"

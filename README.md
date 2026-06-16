@@ -1,6 +1,6 @@
-# Simek Advisors — Basedash Variant
+# Numari — Basedash Variant
 
-The Basedash-styled visual variant of the Simek Advisors marketing site.
+The Basedash-styled visual variant of the Numari marketing site.
 Sister project to `../Airtable_website/` (the editorial-Airtable variant).
 
 ## Stack

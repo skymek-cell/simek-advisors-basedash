@@ -5,7 +5,7 @@ import { TopNav } from "../TopNav";
 describe("TopNav", () => {
   it("renders wordmark and CTA", () => {
     render(<TopNav />);
-    expect(screen.getByText("Simek Advisors")).toBeInTheDocument();
+    expect(screen.getByText("Numari")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /book a call/i })).toBeInTheDocument();
   });
   it("links to #services, #about, #book", () => {

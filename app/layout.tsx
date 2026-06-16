@@ -8,22 +8,22 @@ const SITE_URL = "https://simek-advisors-basedash.vercel.app"; // PLACEHOLDER �
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Simek Advisors — Strategic finance & fractional CFO for San Diego small businesses",
+  title: "Numari — Strategic finance & fractional CFO for San Diego small businesses",
   description:
     "Fractional CFO, FP&A, pricing, and forecasting for San Diego small businesses. Eight years inside subscription companies, including the analysis behind Ultra/Mint Mobile's T-Mobile acquisition.",
   openGraph: {
-    title: "Simek Advisors",
+    title: "Numari",
     description:
       "Strategic finance and fractional CFO for San Diego small businesses. The finance partner who finds what your books don't show.",
     url: SITE_URL,
-    siteName: "Simek Advisors",
+    siteName: "Numari",
     images: [{ url: "/og.svg", width: 1200, height: 630 }],
     locale: "en_US",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Simek Advisors",
+    title: "Numari",
     description: "Strategic finance for San Diego small businesses.",
     images: ["/og.svg"],
   },
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Simek Advisors",
+  name: "Numari",
   description:
     "Fractional CFO, FP&A, pricing, and forecasting consultancy for San Diego small businesses and subscription companies.",
   url: SITE_URL,
