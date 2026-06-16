@@ -2,9 +2,9 @@
 
 @theme {
   /* Numari dark palette */
-  --color-bg-base: #0a2622;              /* deeper pine, page bg */
+  --color-bg-base: #000000;              /* pure black page bg */
   --color-bg-card: #0E3B36;              /* signature pine - card surface */
-  --color-bg-card-elevated: #144840;     /* slightly lighter pine */
+  --color-bg-card-elevated: #144840;     /* lighter pine - elevated band */
 
   --color-border-neutral: #1f3531;
   --color-border-neutral-strong: #2d4a45;
